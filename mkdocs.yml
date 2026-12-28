@@ -112,6 +112,24 @@ nav:
     - Troubleshooting: matlab/troubleshoot.md
   - Python:
     - python/index.md
+    - Quickstart Guide: python/quickstart.md
+    - Build-Your-Sequence Tutorial: python/tutorial.md
+    - Wiki:
+      - Overview: python/wiki/index.md
+      - Cardiac Triggering: python/wiki/cardiac_triggering.md
+      - Dictionary Generation: python/wiki/dictionary_generation.md
+      - Hardware Specifications: python/wiki/hardware.md
+      - Noise Prewhitening: python/wiki/noise_prewhitening.md
+      - Preparation Modules: python/wiki/preparation_modules.md
+      - Readout Modules: python/wiki/readout_modules.md
+      - Single Parameter Mapping: python/wiki/single_parameter_mapping.md
+      - Trajectory Calibration: python/wiki/trajectory.md
+      - Raw-Data Import: python/wiki/rawdata.md
+      - MRF Reconstruction: python/wiki/reconstruction.md
+      - Multi-Echo Reconstruction: python/wiki/multi_echo.md
+      - Neural State-Transition Matrices (NNSTM): python/wiki/nnstm.md
+      - Pre-Simulation Library: python/wiki/pre_simulation_library.md
+    - Troubleshooting: python/troubleshoot.md
   - Team: team.md
   - Publications: publications.md
   - Blog: blog.md

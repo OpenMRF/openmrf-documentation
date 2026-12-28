@@ -39,8 +39,11 @@ OpenMRF is an open-source Pulseq-based framework for Magnetic Resonance Fingerpr
 
 > Magn Reson Med. 2026 Sep 6. doi: [10.1002/mrm.70586](https://doi.org/10.1002/mrm.70586).
 
-## New to OpenMRF? 
-The original [MATLAB implementation](matlab/index.md) of OpenMRF has been scientifically validated in our [publication in Magnetic Resonance in Medicine](https://doi.org/10.1002/mrm.70586). The [Python implementation](python/index.md) is under active development and represents the next generation of OpenMRF, offering extended functionality, highly accelerated computational pipelines, and a modern software architecture.
+## New to OpenMRF?
+
+The original [MATLAB implementation](matlab/index.md) of OpenMRF has been scientifically validated in our [publication in Magnetic Resonance in Medicine](https://doi.org/10.1002/mrm.70586).
+
+The [Python implementation](python/index.md) is under active development and represents the next generation of OpenMRF, aiming to provide extended functionality, highly accelerated computational pipelines, and a modern software architecture. Both implementations have their own dedicated documentation.
 
 ## Introduction
 OpenMRF is a modular and vendor-neutral [open-source](https://github.com/orgs/OpenMRF/repositories) framework for Magnetic Resonance Fingerprinting (MRF) built on the [Pulseq](https://pulseq.github.io) standard. OpenMRF unifies all core components of the MRF workflow within a single framework: flexible sequence generation, automated Bloch-based dictionary simulation, and low-rank image reconstruction. The provided tools support a wide range of contrast preparations and readouts (e.g., spiral, radial, rosette) and include integrated solutions for trajectory calibration, spin-lock modeling, slice profile simulation, and metadata storage. Designed for reproducibility and portability, OpenMRF enables easy deployment of MRF protocols across multiple scanner platforms, including Siemens, GE, Philips and United Imaging systems.
