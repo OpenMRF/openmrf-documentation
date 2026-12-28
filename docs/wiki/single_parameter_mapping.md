@@ -54,7 +54,7 @@ Reference measurements for **T1ρ**, **T2ρ**, and **adiabatic T1ρ** are not ty
 The corresponding source code can be found in:
 
 ```text
-main_sequence/relax_mapping
+main_sequences/relax_mapping
 ```
 
 These reference mapping sequences are based on an **interleaved spiral readout**.

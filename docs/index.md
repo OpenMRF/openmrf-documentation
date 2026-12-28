@@ -17,7 +17,7 @@ hide:
 <div class="center-buttons" markdown="1">
   <a href="quickstart" class="md-button"> 🚀 Quickstart</a>
   <a href="https://doi.org/10.1002/mrm.70586" class="md-button" target="_blank"> 📝 Paper</a>
-  <a href="https://github.com/OpenMRF/openmrf-core-matlab" class="md-button" target="_blank"> :fontawesome-brands-github: Github</a>
+  <a href="https://github.com/OpenMRF/openmrf-core-matlab" class="md-button" target="_blank"> :fontawesome-brands-github: GitHub</a>
 </div>
 
 <br>
@@ -56,7 +56,7 @@ The main [`openmrf-core-matlab`](https://github.com/OpenMRF/openmrf-core-matlab)
 
 - `user_specifications/`: User specific definitions (automatically generated via `install_OpenMRF.m`) and MRI system specifications (create a `.csv` file for your system's gradient limits and timings).
 
-We also provide a separate [`openmrf-publications`](https://github.com/OpenMRF/openmrf-publications) repository that contains the exact sequences and reconstruction scipts that were used to obtain the results presented in OpenMRF-related publications. 
+We also provide a separate [`openmrf-publications`](https://github.com/OpenMRF/openmrf-publications) repository that contains the exact sequences and reconstruction scripts that were used to obtain the results presented in OpenMRF-related publications. 
 
 ## System Requirements
 - **MATLAB** tested with R2024b and R2025a on Win11 and Ubuntu 22.04. 

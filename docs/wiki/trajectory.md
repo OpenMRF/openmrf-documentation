@@ -129,7 +129,7 @@ path_raw_traj = '...';
 The trajectory processing is performed automatically via:
 
 ```matlab
-TRAJ_reco();
+[ktraj_meas, ktraj_hash] = TRAJ_reco(path_raw_traj, path_backup_traj, vendor, [8:8:48]);
 ```
 
 The reconstructed trajectories are then used for MRF reconstruction.

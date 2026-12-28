@@ -1,4 +1,4 @@
-Originally, the OpenMRF project did not start with the goal of unifying MRF, but rather with the simple aim of creating a modular framework for MRI. In the directory `include_pulseq_toolbox/src_readouts`, you can find all kinds of readouts, which can be easily combined with [preparations](https://openmrf.org/wiki/preparation_modules/). All readouts are initialized with a respective `..._init()` function and can be used with a corresponding `..._add()` function. For MRF, the central readout package is SPI. Historically, this package was designed solely for spiral readouts. Today, SPI can be used to implement different trajectories, including radial, rosette, and cones. In addition to the readout trajectory, SPI can be used for FLASH-like, FISP-like, or bSSFP-like acquisitions, and the package can be used for 2D, stacked 3D, or 3D k-space sampling. In the following, the SPI package is explained step by step. At the end of the page, we also describe the other readouts, which can be used for non-MRF purposes.
+Originally, the OpenMRF project did not start with the goal of unifying MRF, but rather with the simple aim of creating a modular framework for MRI. In the directory `include_pulseq_toolbox/src_readouts`, you can find all kinds of readouts, which can be easily combined with [preparations](preparation_modules.md). All readouts are initialized with a respective `..._init()` function and can be used with a corresponding `..._add()` function. For MRF, the central readout package is SPI. Historically, this package was designed solely for spiral readouts. Today, SPI can be used to implement different trajectories, including radial, rosette, and cones. In addition to the readout trajectory, SPI can be used for FLASH-like, FISP-like, or bSSFP-like acquisitions, and the package can be used for 2D, stacked 3D, or 3D k-space sampling. In the following, the SPI package is explained step by step. At the end of the page, we also describe the other readouts, which can be used for non-MRF purposes.
 
 ### Step 1: Define the Field of View
 The field-of-view parameters are stored in the `FOV` struct. It is important to distinguish between 2D, stacked 3D, and 3D acquisitions.
@@ -59,11 +59,11 @@ For MRF, we store the flip angles and repetition times in the `MRF` struct. Ther
 === "Random Sinusoidals"
     For cardiac MRF, we usually use random sinusoidal flip-angle patterns. Random means that the peak flip angle for one half-sinusoid is randomly selected between a defined minimum and maximum value. For cardiac MRF, `MRF.nr` defines the number of TRs for one segment (or heartbeat). The total number of TRs is then `MRF.nr * MRF.n_segm`. Note that you can set `MRF.TRs` to 0, which will minimize the TR.
     ```matlab
-    MRF.nr     = 48;                         % numer of readouts per hear beat
+    MRF.nr     = 48;                         % number of readouts per heartbeat
     MRF.NR     = MRF.n_segm * MRF.nr;        % total number of readouts
     MRF.TRs    = 0.0 *1e-3 *ones(MRF.NR,1);  % minimize TRs
     MRF.FA_min = 4 *pi/180;                  % [rad] minimum flip angle
-    MRF.FA_max = 15 *pi/180;                 % [rad] minimum flip angle
+    MRF.FA_max = 15 *pi/180;                 % [rad] maximum flip angle
     MRF.FAs    = MRF_calc_FAs_sin_rand(MRF.FA_min, MRF.FA_max, MRF.nr, MRF.n_segm);
     ```
 
@@ -91,7 +91,7 @@ SPI.exc_fa_mode   = 'import';    % 'equal',  'ramped',  'import'
 SPI.reph_duration = 1.0 *1e-3;   % [s] slice rephaser duration
 ```
 
-The SPI package supports all main spoiling modes. You can choose between gradient and/or RF spoiling. The number of 2pi twists within the selected slice should be an integer value greater than 1. Note that for stacked 3D, the number of twists needs to be greater than 1 in each subslice, which is ensured by multiplication with `FOV.Nz`. For a 3D readout, replace `FOV.Nz` with `FOV.Nxy`. RF spoiling can be done either with linear or quadratic phase increments. bSSFP works with linear spoiling, while FLASH needs quadratic spoiling. For bSSFP, the RF increment should be 180°, while FLASH uses 117°. For FISP, the RF increment is 0°, and linear or quadratic spoiling makes no difference.
+The SPI package supports all main spoiling modes. You can choose between gradient and/or RF spoiling. For unbalanced readouts, the number of 2pi twists within the selected slice should be an integer value greater than 1. Note that for stacked 3D, the number of twists needs to be greater than 1 in each subslice, which is ensured by multiplication with `FOV.Nz`. For a 3D readout, replace `FOV.Nz` with `FOV.Nxy`. RF spoiling can be done either with linear or quadratic phase increments. bSSFP requires balanced gradients (`SPI.spoil_nTwist = 0`) and a linear RF phase increment of 180°, while FLASH uses gradient spoiling and quadratic RF spoiling with an increment of 117°. For FISP, the RF increment is 0°, and linear or quadratic spoiling makes no difference.
 
 ```matlab
 % params: gradient spoiling & rf spoiling
