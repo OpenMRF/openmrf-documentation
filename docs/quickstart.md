@@ -15,12 +15,14 @@ Before cloning the main OpenMRF repository, we recommend creating a top-level fo
 Go to <https://github.com/OpenMRF/openmrf-core-matlab>. We recommend you fork the repository - this will allow you to make and keep track of changes while also staying up to date with our updates. Then, open a terminal, navigate to the location where you want your code to live (if you follow the above recommendation, this would be the `OpenMRF` folder), and run 
 === "Original repo"
     ```bash
-    git clone <git@github.com:OpenMRF/openmrf-core-matlab.git>
+    git clone git@github.com:OpenMRF/openmrf-core-matlab.git
     ```
 === "Forked repo"
     ```bash
-    git clone <link-to-your-forked-repo>
+    git clone https://github.com/YOUR-USERNAME/openmrf-core-matlab.git
     ```
+
+For the forked repository, replace `YOUR-USERNAME` with your GitHub username. The SSH command for the original repository requires a configured GitHub SSH key.
 
 This will create the following file tree:
 ```text
@@ -100,8 +102,10 @@ to show PNS in all major slice orientations.
 - `flag_sound`: when set to 1, the sound resulting from gradient vibrations when running your sequence will be simulated and played by your default speaker. 
 - `flag_mrf`: when set to 1, an MRF dictionary is created based on your sequence, allowing you to confirm that your sequence creates your intended signal evolutions. 
 
+Before compiling the test sequence, set `flag_backup = 1;` (or `2`) and run `pulseq_mrf.m` to save the `.seq` file and the corresponding backup files.
+
 ## 6. Acquire data.
-For more information on how to run `.seq` files on your scanner, see <https://pulseq.github.io/index.html>. Export the raw data as a `.dat` file. 
+For more information on how to run `.seq` files on your scanner, see <https://pulseq.github.io/index.html>. Export the raw data in the format expected by OpenMRF: `.dat` for Siemens, `.h5` for ISMRMRD, or `.mat` in the OpenMRF-compatible format for GE, United Imaging or Philips. 
 
 !!! danger 
     Make sure you know what you're doing before you start running Pulseq sequences on your scanner. 
@@ -110,7 +114,7 @@ For more information on how to run `.seq` files on your scanner, see <https://pu
     If you are using a Siemens system, make sure to set `Timing and Flip Angles` in the `Sequence/Special` tab to `strict`. Otherwise, all RF events might be rescaled if the peak RF voltage exceeds your scanner's limit.  -->
 
 ## 7. Reconstruct the data and create parametric maps.
-In Matlab, navigate to `main_sequences/fingerprinting` and open `reco_mrf.m`. Set `vendor` to the make of the MRI machine you used for data acquisition (capitalized), and let `path_raw_mrf` point to the rawdata file. For now, we are not correcting for trajectory imperfections, so delete or comment the line defining `path_raw_traj` - in this case, the nominal trajectory will be used for reconstruction (more information on trajectory calibration [here](wiki/trajectory.md)). After having updated the paths, run the file. Once the reconstruction is complete, a figure showing the final parametric maps should appear, as well as a pop-up window asking where to save the results. 
+In Matlab, navigate to `main_sequences/fingerprinting` and open `reco_mrf.m`. Set `vendor` to the corresponding identifier (`Siemens`, `GE`, `UI`, `Philips`, or `ISMRMRD`), and let `path_raw_mrf` point to the rawdata file. Make sure that the corresponding workspace backup is available in the configured `Pulseq_Workspace` directory. The raw-data reader searches this directory automatically; `path_backup_mrf` can be used to explicitly select a backup once the automatic lookup succeeds. For now, we are not correcting for trajectory imperfections, so set `path_raw_traj = [];` - in this case, the nominal trajectory will be used for reconstruction (more information on trajectory calibration [here](wiki/trajectory.md)). After having updated the paths, run the file. Once the reconstruction is complete, a figure showing the final parametric maps should appear, as well as a pop-up window asking where to save the results. 
 
 ## 8. Your feedback matters! 
-Please help us improve OpenMRF. If you encounter any bugs, issues, or limitations - send us an [email](mailto:maximilian.gram@uni-wuerzburg.de,tomgr@med.umich.edu) or create an issue on the [github page](https://github.com/OpenMRF/openmrf-core-matlab/issues)! 
+Please help us improve OpenMRF. If you encounter any bugs, issues, or limitations - send us an [email](mailto:maximilian.gram@uni-wuerzburg.de,tomgr@med.umich.edu) or create an issue on the [GitHub page](https://github.com/OpenMRF/openmrf-core-matlab/issues)! 

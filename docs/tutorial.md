@@ -37,14 +37,14 @@ pulseq_scanner = 'Siemens_Sola_1,5T_MIITT';
 pulseq_init();
 ```
 
-The main thing you may want to edit in this cell is the flags (see [here](quickstart.md/#5-compile-a-test-sequence) for more detail) and the scanner selection. 
+The main thing you may want to edit in this cell is the flags (see [here](quickstart.md#5-compile-a-test-sequence) for more detail) and the scanner selection. 
 
 ### Cell 2: FOV geometry
 Here, you can set matrix size, FOV, etc. 
 ``` matlab
 %% FOV geometry
 FOV.Nxy    = 256;        % [ ] matrix size
-FOV.Nz     = 1;          % [ ] numer of "stack-of-spirals", 1 -> 2D
+FOV.Nz     = 1;          % [ ] number of "stack-of-spirals", 1 -> 2D
 FOV.fov_xy = 256 *1e-3;  % [m] FOV geometry
 FOV.dz     = 5   *1e-3;  % [m] slice thickness
 FOV_init();
@@ -137,7 +137,7 @@ In short, this block does two things: (1) it sets all design targets, and (2) it
 
 There are a number of parameters that you might need to adapt, based on your scanner limitations. For example, you may not be able to run a very high time bandwidth product RF pulse that is also short. 
 
-Another important thing to consider are the gradient and slew rate limits and the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set `flag_pns = 1` at the beginning of the script and make sure you stay below ~80-85% in all directions. 
+Another important thing to consider are the gradient and slew rate limits at the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set `flag_pns = 1` at the beginning of the script and make sure you stay below ~80-85% in all directions. 
 
 ### Cell 5: Inversion preparation
 This cell defines the inversion pulse before the MRF train. 
@@ -202,7 +202,7 @@ pulseq_exit();
 
 `pulseq_exit()` handles timing/gradient checks and file export according to your flags in cell 1.
 
-Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling `seq_plot()` with no arguments, use `seq.plot('TimeRange', [0 1])` to plot the first second of the sequence (or adapt the time range to the part that matters to you). 
+Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling `seq.plot()` with no arguments, use `seq.plot('TimeRange', [0 1])` to plot the first second of the sequence (or adapt the time range to the part that matters to you). 
 
 ---
 
@@ -236,7 +236,7 @@ pulseq_scanner = 'Siemens_Sola_1,5T_MIITT';
 pulseq_init();
 ```
 
-The main thing you may want to edit in this cell is the flags (see [here](quickstart.md/#5-compile-a-test-sequence) for more detail) and the scanner selection. 
+The main thing you may want to edit in this cell is the flags (see [here](quickstart.md#5-compile-a-test-sequence) for more detail) and the scanner selection. 
 
 ### Cell 2: FOV geometry
 Cardiac defaults differ from the brain MRF example and use a larger in-plane FOV. Feel free to adapt to your specific needs, but be aware that changing the FOV geometry might influence timings. 
@@ -292,11 +292,11 @@ Within each segment, cMRF uses `MRF.nr` readouts. Total readouts are `MRF.NR = M
 
 ``` matlab
 %% params: MRF flipangles and repetition times
-MRF.nr     = 48;                         % numer of readouts per hear beat
+MRF.nr     = 48;                         % number of readouts per heartbeat
 MRF.NR     = MRF.n_segm * MRF.nr;        % total number of readouts
 MRF.TRs    = 0.0 *1e-3 *ones(MRF.NR,1);  % minimize TRs
 MRF.FA_min = 4 *pi/180;                  % [rad] minimum flip angle
-MRF.FA_max = 15 *pi/180;                 % [rad] minimum flip angle
+MRF.FA_max = 15 *pi/180;                 % [rad] maximum flip angle
 MRF.FAs    = MRF_calc_FAs_sin_rand(MRF.FA_min, MRF.FA_max, MRF.nr, MRF.n_segm);
 
 % or use constant FAs
@@ -330,7 +330,7 @@ end
 Use cases:
 
 - `trigger`: preferred for cardiac scans synchronized to ECG trigger.
-- `constant`: use for controlled phantom tests, ensures fixed delays between segments.
+- `constant`: use for controlled phantom tests, ensures fixed total segment durations.
 - `variable`: use when you want to prescribe variable delays between segments explicitly.
 
 ### Cell 6: spiral readout parameters
@@ -343,7 +343,7 @@ This is one of the most important cells for practical sequence tuning, because i
 SPI.mode_2D_3D     = '2D';      % '2D', '3D' or '3D_stacked'
 SPI.adcBW          = 400 *1e3;  % [Hz] desired receiver bandwidth
 SPI.NR             = MRF.NR;    % [ ] number of repetitions
-SPI.nr             = MRF.nr;    % [ ] numer of readouts per hear beat
+SPI.nr             = MRF.nr;    % [ ] number of readouts per heartbeat
 SPI.mrf_import.TRs = MRF.TRs;   % [s] repetition times
 SPI.mrf_import.FAs = MRF.FAs;   % [rad] flip angles
 
@@ -391,7 +391,7 @@ In short, this block does two things: (1) it sets all design targets, and (2) it
 
 There are a number of parameters that you might need to adapt, based on your scanner limitations. For example, you may not be able to run a very high time bandwidth product RF pulse that is also short. 
 
-Another important thing to consider are the gradient and slew rate limits and the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set `flag_pns = 1` at the beginning of the script and make sure you stay below ~80-85% in all directions. 
+Another important thing to consider are the gradient and slew rate limits at the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set `flag_pns = 1` at the beginning of the script and make sure you stay below ~80-85% in all directions. 
 
 Compared to `pulseq_mrf.m`, this block additionally uses `SPI.nr = MRF.nr` and has different default excitation/spoiling settings tailored to the segmented cardiac setup.
 
@@ -445,7 +445,7 @@ T2.bir4_f1    = 640;       % [Hz] maximum rf peak amplitude
 T2.bir4_beta  = 10;        % [ ]  am waveform parameter
 T2.bir4_kappa = atan(10);  % [ ]  fm waveform parameter
 T2.bir4_dw0   = 30000;     % [rad/s] fm waveform scaling
-T2.prep_times = [40 80] * 1e-3;  % [s] inversion times
+T2.prep_times = [40 80] * 1e-3;  % [s] T2 preparation times
 T2            = T2_init(T2, FOV, system);
 ```
 
@@ -481,14 +481,14 @@ For T1rho mapping experiments, the most common edits are `SL.tSL` and `SL.fSL`. 
 
 ``` matlab
 %% params: MLEV T2p preparation
-MLEV.n_mlev   = [1 2];           % number of MLEV4 preps
+MLEV.n_mlev   = [4 8];           % number of MLEV4 preps
 MLEV.fSL      = 250;             % [Hz] eff spin-lock field strength
 MLEV.t_inter  = 1 *1e-5;         % [s]  inter pulse delay for T2 preparation
 MLEV.exc_mode = 'adiabatic_AHP'; % 'adiabatic_BIR4' or 'adiabatic_AHP'
 MLEV = MLEV_init(MLEV, FOV, system);
 ```
 
-MLEV settings matter only for segments labeled `'MLEV'` in `MRF.enc_list`. The prep times for each specific occurence result from the respecive entry of MLEV_.n_mlev times MLEV.t_inter times 4. In the above example, the two MLEV preparations will have total preparation times of 40 and 80 milliseconds. 
+MLEV settings matter only for segments labeled `'MLEV'` in `MRF.enc_list`. The T2-weighted interpulse delay time is calculated as `MLEV.n_mlev * 4 * MLEV.t_inter`, and the T2rho-weighted composite pulse time as `MLEV.n_mlev * 4 * MLEV.tau_composite`, where `MLEV.tau_composite` is derived from `1 / MLEV.fSL`. In the above example, for a gradient raster time of 10 microseconds, the composite pulse times are 64 and 128 ms, and the total interpulse delay times are 0.32 and 0.64 ms (the init function enforces a minimum interpulse delay of two gradient raster steps). The full preparation also includes excitation and tip-up pulses, RF timing overhead and crusher gradients. 
 
 ### Cell 12: fat saturation module
 
@@ -498,7 +498,7 @@ FAT.mode = 'on';
 FAT = FAT_init(FAT, FOV, system);
 ```
 
-If fat suppression is not desired, set `FAT.mode = 'off';`. If active, each acquisition window will be preceded by a fat saturation. 
+If fat suppression is not desired, set `FAT.mode = 'off';`. If active, each acquisition window will be preceded by a fat saturation, except in inversion segments with an inversion recovery time shorter than 200 ms. 
 
 ### Cell 13: validate encoding and adjust segment delays
 Before creating events, the script checks consistency and computes required timing adjustments:
@@ -545,7 +545,7 @@ pulseq_exit();
 
 `pulseq_exit()` handles timing/gradient checks and file export according to your flags in cell 1.
 
-Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling `seq_plot()` with no arguments, use `seq.plot('TimeRange', [0 1])` to plot the first second of the sequence (or adapt the time range to the part that matters to you). 
+Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling `seq.plot()` with no arguments, use `seq.plot('TimeRange', [0 1])` to plot the first second of the sequence (or adapt the time range to the part that matters to you). 
 
 ---
 

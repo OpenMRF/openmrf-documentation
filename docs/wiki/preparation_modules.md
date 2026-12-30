@@ -21,7 +21,7 @@ Before magnetization preparations can be added to a sequence, all preparation mo
 
 ### Examples
 === "Inversion Recovery"
-    The inversion recovery module uses, by default, a hyperbolic sechans inversion pulse calculated via sigpy. Optionally, the inversion recovery times can be an array.
+    The inversion recovery module uses, by default, a hyperbolic secant inversion pulse calculated via sigpy. Optionally, the inversion recovery times can be an array.
     ```matlab
     INV.rf_type      = 'HYPSEC_inversion';
     INV.tExc         = 10 *1e-3;  % [s]  hypsech pulse duration
@@ -53,11 +53,11 @@ Before magnetization preparations can be added to a sequence, all preparation mo
     T2.bir4_beta  = 10;        % [ ]  am waveform parameter
     T2.bir4_kappa = atan(10);  % [ ]  fm waveform parameter
     T2.bir4_dw0   = 30000;     % [rad/s] fm waveform scaling
-    T2.prep_times = [40 80] * 1e-3;  % [s] inversion times
+    T2.prep_times = [40 80] * 1e-3;  % [s] T2 preparation times
     T2            = T2_init(T2, FOV, system);
     ```
 === "Spin-Lock Preparation"
-    The spin-lock preparation can be used for T1\(\rho\), T2\(\rho\), or T2. By default, the [Balanced Spin-Lock preparation](https://doi.org/10.1002/mrm.28585) is used. The default excitation and refocusing pulses are adiabatic half-passage pulses. Optionally, spin-lock times and amplitudes can be arrays.
+    The spin-lock preparation can be used for T1\(\rho\), T2\(\rho\), or T2. By default, the [Balanced Spin-Lock preparation](https://doi.org/10.1002/mrm.28585) is used. The default excitation pulses are adiabatic half-passage pulses, and the default refocusing pulses are block pulses. Optionally, spin-lock times and amplitudes can be arrays.
     ```matlab
     % spin-lock pulses
     SL.relax_type = {'T1p'};         % T1p or T2p or T2
@@ -77,7 +77,7 @@ Before magnetization preparations can be added to a sequence, all preparation mo
     SL = SL_init(SL, FOV, system);
     ```
 === "MLEV Preparation"
-    The MLEV preparation can be used for T2 or T2\(\rho\) preparation. The original idea of MLEV phase cycling was already published in [1981](https://doi.org/10.1016/0022‐2364(81)90082‐2). The concept of this implementation is explained [here](https://doi.org/10.1002/nbm.5199). The preparation uses, by default, adiabatic half passages for excitation. Refocusing is done using multiple composite block pulses, which have a symmetric phase-cycling scheme (e.g. + - - +). The number of refocusing pulses is always a multiple of 4. The interpulse delay is the delay between consecutive block pulses and defines the T2 weighting. However, MLEV preparations use many refocusing pulses, and during these pulses the magnetization will experience additional T2\(\rho\) weighting. If the interpulse delay is set to 0, the preparation will encode pure T2\(\rho\) contrast. The final preparation times are stored in `MLEV.t2_prep_times` and `MLEV.t2p_prep_times`. These are calculated in the init function and cannot be set directly. Choosing `MLEV.n_mlev` and `MLEV.t_inter` defines the final contrast weighting. `MLEV.fSL` defines the amplitude of the composite refocusing pulses and is equivalent to a spin-lock amplitude (e.g. 250 Hz leads to a 4 ms composite pulse).
+    The MLEV preparation can be used for T2 or T2\(\rho\) preparation. The original idea of MLEV phase cycling was already published in [1981](https://doi.org/10.1016/0022-2364(81)90082-2). The concept of this implementation is explained [here](https://doi.org/10.1002/nbm.5199). The preparation uses, by default, adiabatic half passages for excitation. Refocusing is done using multiple composite block pulses, which have a symmetric phase-cycling scheme (e.g. + - - +). The number of refocusing pulses is always a multiple of 4. The interpulse delay is the delay between consecutive block pulses and defines the T2 weighting. However, MLEV preparations use many refocusing pulses, and during these pulses the magnetization will experience additional T2\(\rho\) weighting. For predominantly T2\(\rho\)-weighted contrast, minimize the interpulse delay. The init function enforces a minimum of two gradient raster steps, so a setting of 0 does not eliminate the T2 weighting completely. The final preparation times are stored in `MLEV.t2_prep_times` and `MLEV.t2p_prep_times`. These are calculated in the init function and cannot be set directly. Choosing `MLEV.n_mlev` and `MLEV.t_inter` defines the final contrast weighting. `MLEV.fSL` defines the amplitude of the composite refocusing pulses and is equivalent to a spin-lock amplitude (e.g. 250 Hz leads to a 4 ms composite pulse).
     ```matlab
     MLEV.n_mlev   = [1 2 4 8];       % number of MLEV4 preps, -> MLEV4 MLEV8 MLEV16 MLEV32
     MLEV.fSL      = 250;             % [Hz] eff spin-lock field strength
@@ -100,4 +100,4 @@ Before magnetization preparations can be added to a sequence, all preparation mo
 When building a sequence, instances of a module can be added using the respective `..._add()` function. If your sequence features multiple instances of the same magnetization preparation module, a counter is increased automatically to ensure that each instance is added with the correct preparation time.
 
 !!! tip
-    Take a closer look at `main_sequences/fingerprinting/pulseq_mrf.m` and `main_sequences/fingerprinting/pulseq_cmrf.m` to understand the use of magnetization preparation and readout modules.
+    Take a closer look at `main_sequences/fingerprinting/pulseq_mrf.m` and `main_sequences/fingerprinting/pulseq_cmrf_template.m` to understand the use of magnetization preparation and readout modules.
