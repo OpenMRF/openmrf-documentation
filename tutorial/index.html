@@ -11,28 +11,24 @@
         <link rel="canonical" href="https://openmrf.org/tutorial/">
       
       
-        <link rel="prev" href="../quickstart/">
-      
-      
-        <link rel="next" href="../wiki/">
       
       
         
       
       
       <link rel="icon" href="../assets/fingerprint.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Build-Your-Sequence Tutorial - OpenMRF Documentation</title>
+        <title>Tutorial - OpenMRF Documentation</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,7 +49,7 @@
     
       <link rel="stylesheet" href="../assets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -62,7 +58,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-RVP54TRC2C"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-RVP54TRC2C",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-RVP54TRC2C",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-RVP54TRC2C"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&e("event","search",{search_term:this.value})});document$.subscribe(function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)}),t.hidden=!1}),location$.subscribe(function(t){e("config","G-RVP54TRC2C",{page_path:t.pathname})})});var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-RVP54TRC2C",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
   
@@ -123,7 +119,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Build-Your-Sequence Tutorial
+              Tutorial
             
           </span>
         </div>
@@ -203,13 +199,13 @@
     
     
       <div class="md-header__source">
-        <a href="https://github.com/OpenMRF/openmrf-core-matlab" title="Go to repository" class="md-source" data-md-component="source">
+        <a href="https://github.com/orgs/OpenMRF/repositories" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
-    OpenMRF/openmrf-core-matlab
+    OpenMRF
   </div>
 </a>
       </div>
@@ -248,56 +244,16 @@
   
   
   
-    <li class="md-tabs__item">
-      <a href="../quickstart/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Quickstart Guide
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-    
-  
-  
-    <li class="md-tabs__item md-tabs__item--active">
-      <a href="./" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Build-Your-Sequence Tutorial
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-  
     
     
       <li class="md-tabs__item">
-        <a href="../wiki/" class="md-tabs__link">
+        <a href="../matlab/" class="md-tabs__link">
           
   
   
     
   
-  Wiki
+  MATLAB
 
         </a>
       </li>
@@ -310,17 +266,20 @@
   
   
   
-    <li class="md-tabs__item">
-      <a href="../troubleshoot/" class="md-tabs__link">
-        
+    
+    
+      <li class="md-tabs__item">
+        <a href="../python/" class="md-tabs__link">
+          
   
   
     
   
-  Troubleshooting
+  Python
 
-      </a>
-    </li>
+        </a>
+      </li>
+    
   
 
       
@@ -420,13 +379,13 @@
   </label>
   
     <div class="md-nav__source">
-      <a href="https://github.com/OpenMRF/openmrf-core-matlab" title="Go to repository" class="md-source" data-md-component="source">
+      <a href="https://github.com/orgs/OpenMRF/repositories" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
-    OpenMRF/openmrf-core-matlab
+    OpenMRF
   </div>
 </a>
     </div>
@@ -468,8 +427,83 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../matlab/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MATLAB
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MATLAB
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../quickstart/" class="md-nav__link">
+      <a href="../matlab/quickstart/" class="md-nav__link">
         
   
   
@@ -488,40 +522,16 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build-Your-Sequence Tutorial
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../matlab/tutorial/" class="md-nav__link">
         
   
   
@@ -537,328 +547,13 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#ir-fisp-mrf-type-sequences-pulseq_mrfm" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        IR-FISP MRF type sequences: pulseq_mrf.m
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="IR-FISP MRF type sequences: pulseq_mrf.m">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#cell-1-set-definitions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 1: set definitions
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-2-fov-geometry" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 2: FOV geometry
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-3-set-mrf-flip-angles-and-repetition-times" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 3: set MRF flip angles and repetition times
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-4-rf-excitation-and-trajectory-parameters" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 4: RF excitation and trajectory parameters
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-5-inversion-preparation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 5: Inversion preparation
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-6-noise-pre-scans" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 6: Noise pre-scans
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-7-build-sequence-events" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 7: build sequence events
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cells-8-9-plotting-and-export" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cells 8 &amp; 9: plotting and export
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#cmrf-type-sequences-pulseq_cmrf_templatem" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        cMRF type sequences: pulseq_cmrf_template.m
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="cMRF type sequences: pulseq_cmrf_template.m">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#cell-1-set-definitions_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 1: set definitions
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-2-fov-geometry_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 2: FOV geometry
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-3-define-the-segment-encoding-list" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 3: define the segment encoding list
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-4-set-flip-angles-and-trs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 4: set flip angles and TRs
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-5-segment-timing-mode-and-trigger-behavior" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 5: segment timing mode and trigger behavior
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-6-spiral-readout-parameters" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 6: spiral readout parameters
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-7-inversion-preparation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 7: inversion preparation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-8-saturation-preparation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 8: saturation preparation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-9-t2-preparation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 9: T2 preparation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-10-spin-lock-preparation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 10: spin-lock preparation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-11-mlev-preparation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 11: MLEV preparation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-12-fat-saturation-module" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 12: fat saturation module
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-13-validate-encoding-and-adjust-segment-delays" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 13: validate encoding and adjust segment delays
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-14-noise-pre-scans" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 14: noise pre-scans
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cell-15-generate-the-sequence" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cell 15: generate the sequence
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cells-16-17-plotting-and-export" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cells 16 &amp; 17: plotting and export
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -899,11 +594,11 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../wiki/" class="md-nav__link ">
+            <a href="../matlab/wiki/" class="md-nav__link ">
               
   
   
@@ -921,14 +616,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -947,7 +642,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/cardiac_triggering/" class="md-nav__link">
+      <a href="../matlab/wiki/cardiac_triggering/" class="md-nav__link">
         
   
   
@@ -975,7 +670,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/dictionary_generation/" class="md-nav__link">
+      <a href="../matlab/wiki/dictionary_generation/" class="md-nav__link">
         
   
   
@@ -1003,7 +698,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/hardware/" class="md-nav__link">
+      <a href="../matlab/wiki/hardware/" class="md-nav__link">
         
   
   
@@ -1031,7 +726,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/noise_prewhitening/" class="md-nav__link">
+      <a href="../matlab/wiki/noise_prewhitening/" class="md-nav__link">
         
   
   
@@ -1059,7 +754,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/preparation_modules/" class="md-nav__link">
+      <a href="../matlab/wiki/preparation_modules/" class="md-nav__link">
         
   
   
@@ -1087,7 +782,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/readout_modules/" class="md-nav__link">
+      <a href="../matlab/wiki/readout_modules/" class="md-nav__link">
         
   
   
@@ -1115,7 +810,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/single_parameter_mapping/" class="md-nav__link">
+      <a href="../matlab/wiki/single_parameter_mapping/" class="md-nav__link">
         
   
   
@@ -1143,7 +838,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../wiki/trajectory/" class="md-nav__link">
+      <a href="../matlab/wiki/trajectory/" class="md-nav__link">
         
   
   
@@ -1170,15 +865,16 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
   
     <li class="md-nav__item">
-      <a href="../troubleshoot/" class="md-nav__link">
+      <a href="../matlab/troubleshoot/" class="md-nav__link">
         
   
   
@@ -1194,6 +890,645 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../python/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quickstart Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/tutorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build-Your-Sequence Tutorial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../python/wiki/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wiki
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Wiki
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/cardiac_triggering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cardiac Triggering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/dictionary_generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dictionary Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware Specifications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/noise_prewhitening/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Noise Prewhitening
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/preparation_modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preparation Modules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/readout_modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Readout Modules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/single_parameter_mapping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Single Parameter Mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/trajectory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trajectory Calibration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/rawdata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Raw-Data Import
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/reconstruction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MRF Reconstruction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/multi_echo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multi-Echo Reconstruction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/nnstm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Neural State-Transition Matrices (NNSTM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/wiki/pre_simulation_library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pre-Simulation Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python/troubleshoot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1625,7 +1960,7 @@
   
 
 
-  <h1>Build-Your-Sequence Tutorial</h1>
+  <h1>Tutorial</h1>
 
 <p>A central feature of MRF is the great flexibility in sequence design. While we provide a few <a href="https://github.com/OpenMRF/openmrf-publications/tree/main/2026_MRM_OpenMRF">example sequences</a> for you to use and reproduce the results presented in the original <a href="https://arxiv.org/abs/2604.22713">OpenMRF publication</a>, we encourage you to modify the sequence creation code and adapt it according to your needs. Importantly, since the dictionary creation is fully automated and based on the .seq file, you do not have to make any changes to the reconstruction pipeline! Most changes to the sequence will automatically be detected by the automated dictionary creation code and produce a dictionary that accurately reflects the experiment run on the scanner.  </p>
 <p>We currently provide several different templates for MRF sequences (all to be found in the <code>main_sequences/fingerprinting</code> folder of the <a href="https://github.com/OpenMRF/openmrf-core-matlab"><code>openmrf-core-matlab</code></a> repository). In this tutorial, we will focus on two of the scripts found there (<code>pulseq_mrf.m</code> and <code>pulseq_cmrf_template.m</code>), explain the code in detail (cell by cell) and lay out potential modifications. </p>
@@ -1660,7 +1995,7 @@
 <p>Here, you can set matrix size, FOV, etc. 
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c">%% FOV geometry</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">FOV</span><span class="p">.</span><span class="n">Nxy</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="mi">256</span><span class="p">;</span><span class="w">        </span><span class="c">% [ ] matrix size</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">FOV</span><span class="p">.</span><span class="n">Nz</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">          </span><span class="c">% [ ] numer of "stack-of-spirals", 1 -&gt; 2D</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">FOV</span><span class="p">.</span><span class="n">Nz</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">          </span><span class="c">% [ ] number of "stack-of-spirals", 1 -&gt; 2D</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">FOV</span><span class="p">.</span><span class="n">fov_xy</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="mi">256</span><span class="w"> </span><span class="o">*</span><span class="mf">1e-3</span><span class="p">;</span><span class="w">  </span><span class="c">% [m] FOV geometry</span>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">FOV</span><span class="p">.</span><span class="n">dz</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="mi">5</span><span class="w">   </span><span class="o">*</span><span class="mf">1e-3</span><span class="p">;</span><span class="w">  </span><span class="c">% [m] slice thickness</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">FOV_init</span><span class="p">();</span>
@@ -1746,7 +2081,7 @@
 </span></code></pre></div>
 <p>In short, this block does two things: (1) it sets all design targets, and (2) it runs <code>SPI_init</code> to compute an implementation that actually satisfies your scanner limits. The final implemented TR values are written back into <code>MRF.TRs</code>.</p>
 <p>There are a number of parameters that you might need to adapt, based on your scanner limitations. For example, you may not be able to run a very high time bandwidth product RF pulse that is also short. </p>
-<p>Another important thing to consider are the gradient and slew rate limits and the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set <code>flag_pns = 1</code> at the beginning of the script and make sure you stay below ~80-85% in all directions. </p>
+<p>Another important thing to consider are the gradient and slew rate limits at the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set <code>flag_pns = 1</code> at the beginning of the script and make sure you stay below ~80-85% in all directions. </p>
 <h3 id="cell-5-inversion-preparation">Cell 5: Inversion preparation</h3>
 <p>This cell defines the inversion pulse before the MRF train. </p>
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c">%% params: Inversion</span>
@@ -1794,7 +2129,7 @@
 </span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="n">pulseq_exit</span><span class="p">();</span>
 </span></code></pre></div>
 <p><code>pulseq_exit()</code> handles timing/gradient checks and file export according to your flags in cell 1.</p>
-<p>Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling <code>seq_plot()</code> with no arguments, use <code>seq.plot('TimeRange', [0 1])</code> to plot the first second of the sequence (or adapt the time range to the part that matters to you). </p>
+<p>Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling <code>seq.plot()</code> with no arguments, use <code>seq.plot('TimeRange', [0 1])</code> to plot the first second of the sequence (or adapt the time range to the part that matters to you). </p>
 <hr />
 <h2 id="cmrf-type-sequences-pulseq_cmrf_templatem">cMRF type sequences: <code>pulseq_cmrf_template.m</code></h2>
 <p><code>pulseq_cmrf_template.m</code> is a modular example for cardiac MRF. In contrast to <code>pulseq_mrf.m</code>, it organizes the acquisition into <strong>segments</strong>, each segment starting with a selected preparation (or no preparation), followed by readouts. While this kind of sequence is typically used in combination with ECG triggering to ensure the acquisition windows fall int o the same cardiac phase, triggering can also be disabled and replaced with fixed or flexible delays between the acquisition windows - more information below.</p>
@@ -1868,11 +2203,11 @@
 <h3 id="cell-4-set-flip-angles-and-trs">Cell 4: set flip angles and TRs</h3>
 <p>Within each segment, cMRF uses <code>MRF.nr</code> readouts. Total readouts are <code>MRF.NR = MRF.n_segm * MRF.nr</code>.</p>
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c">%% params: MRF flipangles and repetition times</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="mi">48</span><span class="p">;</span><span class="w">                         </span><span class="c">% numer of readouts per hear beat</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="mi">48</span><span class="p">;</span><span class="w">                         </span><span class="c">% number of readouts per heartbeat</span>
 </span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="n">MRF</span><span class="p">.</span><span class="n">NR</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">n_segm</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="p">;</span><span class="w">        </span><span class="c">% total number of readouts</span>
 </span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="n">MRF</span><span class="p">.</span><span class="n">TRs</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="mf">0.0</span><span class="w"> </span><span class="o">*</span><span class="mf">1e-3</span><span class="w"> </span><span class="o">*</span><span class="nb">ones</span><span class="p">(</span><span class="n">MRF</span><span class="p">.</span><span class="n">NR</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span><span class="w">  </span><span class="c">% minimize TRs</span>
 </span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="n">MRF</span><span class="p">.</span><span class="n">FA_min</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">*</span><span class="nb">pi</span><span class="o">/</span><span class="mi">180</span><span class="p">;</span><span class="w">                  </span><span class="c">% [rad] minimum flip angle</span>
-</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="n">MRF</span><span class="p">.</span><span class="n">FA_max</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="mi">15</span><span class="w"> </span><span class="o">*</span><span class="nb">pi</span><span class="o">/</span><span class="mi">180</span><span class="p">;</span><span class="w">                 </span><span class="c">% [rad] minimum flip angle</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="n">MRF</span><span class="p">.</span><span class="n">FA_max</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="mi">15</span><span class="w"> </span><span class="o">*</span><span class="nb">pi</span><span class="o">/</span><span class="mi">180</span><span class="p">;</span><span class="w">                 </span><span class="c">% [rad] maximum flip angle</span>
 </span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="n">MRF</span><span class="p">.</span><span class="n">FAs</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="n">MRF_calc_FAs_sin_rand</span><span class="p">(</span><span class="n">MRF</span><span class="p">.</span><span class="n">FA_min</span><span class="p">,</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">FA_max</span><span class="p">,</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="p">,</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">n_segm</span><span class="p">);</span>
 </span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a>
 </span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="c">% or use constant FAs</span>
@@ -1902,7 +2237,7 @@
 <p>Use cases:</p>
 <ul>
 <li><code>trigger</code>: preferred for cardiac scans synchronized to ECG trigger.</li>
-<li><code>constant</code>: use for controlled phantom tests, ensures fixed delays between segments.</li>
+<li><code>constant</code>: use for controlled phantom tests, ensures fixed total segment durations.</li>
 <li><code>variable</code>: use when you want to prescribe variable delays between segments explicitly.</li>
 </ul>
 <h3 id="cell-6-spiral-readout-parameters">Cell 6: spiral readout parameters</h3>
@@ -1913,7 +2248,7 @@
 </span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="n">SPI</span><span class="p">.</span><span class="n">mode_2D_3D</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="s">'2D'</span><span class="p">;</span><span class="w">      </span><span class="c">% '2D', '3D' or '3D_stacked'</span>
 </span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="n">SPI</span><span class="p">.</span><span class="n">adcBW</span><span class="w">          </span><span class="p">=</span><span class="w"> </span><span class="mi">400</span><span class="w"> </span><span class="o">*</span><span class="mf">1e3</span><span class="p">;</span><span class="w">  </span><span class="c">% [Hz] desired receiver bandwidth</span>
 </span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="n">SPI</span><span class="p">.</span><span class="n">NR</span><span class="w">             </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">NR</span><span class="p">;</span><span class="w">    </span><span class="c">% [ ] number of repetitions</span>
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="n">SPI</span><span class="p">.</span><span class="n">nr</span><span class="w">             </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="p">;</span><span class="w">    </span><span class="c">% [ ] numer of readouts per hear beat</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="n">SPI</span><span class="p">.</span><span class="n">nr</span><span class="w">             </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">nr</span><span class="p">;</span><span class="w">    </span><span class="c">% [ ] number of readouts per heartbeat</span>
 </span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="n">SPI</span><span class="p">.</span><span class="n">mrf_import</span><span class="p">.</span><span class="n">TRs</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">TRs</span><span class="p">;</span><span class="w">   </span><span class="c">% [s] repetition times</span>
 </span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="n">SPI</span><span class="p">.</span><span class="n">mrf_import</span><span class="p">.</span><span class="n">FAs</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">MRF</span><span class="p">.</span><span class="n">FAs</span><span class="p">;</span><span class="w">   </span><span class="c">% [rad] flip angles</span>
 </span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>
@@ -1958,7 +2293,7 @@
 </span></code></pre></div>
 <p>In short, this block does two things: (1) it sets all design targets, and (2) it runs <code>SPI_init</code> to compute an implementation that actually satisfies your scanner limits. The final implemented TR values are written back into <code>MRF.TRs</code>.</p>
 <p>There are a number of parameters that you might need to adapt, based on your scanner limitations. For example, you may not be able to run a very high time bandwidth product RF pulse that is also short. </p>
-<p>Another important thing to consider are the gradient and slew rate limits and the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set <code>flag_pns = 1</code> at the beginning of the script and make sure you stay below ~80-85% in all directions. </p>
+<p>Another important thing to consider are the gradient and slew rate limits at the end of this cell. The values you set here will be multiplied with the limits defined in your scanner specification .csv file. Depending on your specific scanner setup, they might require some tinkering. Reducing the limits may slow down your sequence, while setting them too high might result in PNS violations that will cause your sequence to not execute. A good way to check this is to set <code>flag_pns = 1</code> at the beginning of the script and make sure you stay below ~80-85% in all directions. </p>
 <p>Compared to <code>pulseq_mrf.m</code>, this block additionally uses <code>SPI.nr = MRF.nr</code> and has different default excitation/spoiling settings tailored to the segmented cardiac setup.</p>
 <h3 id="cell-7-inversion-preparation-module">Cell 7: inversion preparation module</h3>
 <p>This cell defines the inversion pulse before the MRF train. </p>
@@ -1999,7 +2334,7 @@
 </span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a><span class="n">T2</span><span class="p">.</span><span class="n">bir4_beta</span><span class="w">  </span><span class="p">=</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span><span class="w">        </span><span class="c">% [ ]  am waveform parameter</span>
 </span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="n">T2</span><span class="p">.</span><span class="n">bir4_kappa</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="nb">atan</span><span class="p">(</span><span class="mi">10</span><span class="p">);</span><span class="w">  </span><span class="c">% [ ]  fm waveform parameter</span>
 </span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="n">T2</span><span class="p">.</span><span class="n">bir4_dw0</span><span class="w">   </span><span class="p">=</span><span class="w"> </span><span class="mi">30000</span><span class="p">;</span><span class="w">     </span><span class="c">% [rad/s] fm waveform scaling</span>
-</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a><span class="n">T2</span><span class="p">.</span><span class="n">prep_times</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="mi">40</span><span class="w"> </span><span class="mi">80</span><span class="p">]</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1e-3</span><span class="p">;</span><span class="w">  </span><span class="c">% [s] inversion times</span>
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a><span class="n">T2</span><span class="p">.</span><span class="n">prep_times</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="mi">40</span><span class="w"> </span><span class="mi">80</span><span class="p">]</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1e-3</span><span class="p">;</span><span class="w">  </span><span class="c">% [s] T2 preparation times</span>
 </span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a><span class="n">T2</span><span class="w">            </span><span class="p">=</span><span class="w"> </span><span class="n">T2_init</span><span class="p">(</span><span class="n">T2</span><span class="p">,</span><span class="w"> </span><span class="n">FOV</span><span class="p">,</span><span class="w"> </span><span class="nb">system</span><span class="p">);</span>
 </span></code></pre></div>
 <p><code>T2.prep_times</code> is a key parameter to tune the T2 encoding and the length of this array has to correspond to the number of T2 preps in the MRF encoding list.</p>
@@ -2027,19 +2362,19 @@
 <p>For T1rho mapping experiments, the most common edits are <code>SL.tSL</code> and <code>SL.fSL</code>. The length of these arrays has to correspond to the number of SL T1rho preps in the MRF encoding list</p>
 <h3 id="cell-11-mlev-preparation-module">Cell 11: MLEV preparation module</h3>
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="c">%% params: MLEV T2p preparation</span>
-</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="n">MLEV</span><span class="p">.</span><span class="n">n_mlev</span><span class="w">   </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="mi">1</span><span class="w"> </span><span class="mi">2</span><span class="p">];</span><span class="w">           </span><span class="c">% number of MLEV4 preps</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="n">MLEV</span><span class="p">.</span><span class="n">n_mlev</span><span class="w">   </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="mi">4</span><span class="w"> </span><span class="mi">8</span><span class="p">];</span><span class="w">           </span><span class="c">% number of MLEV4 preps</span>
 </span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="n">MLEV</span><span class="p">.</span><span class="n">fSL</span><span class="w">      </span><span class="p">=</span><span class="w"> </span><span class="mi">250</span><span class="p">;</span><span class="w">             </span><span class="c">% [Hz] eff spin-lock field strength</span>
 </span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="n">MLEV</span><span class="p">.</span><span class="n">t_inter</span><span class="w">  </span><span class="p">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">*</span><span class="mf">1e-5</span><span class="p">;</span><span class="w">         </span><span class="c">% [s]  inter pulse delay for T2 preparation</span>
 </span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a><span class="n">MLEV</span><span class="p">.</span><span class="n">exc_mode</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">'adiabatic_AHP'</span><span class="p">;</span><span class="w"> </span><span class="c">% 'adiabatic_BIR4' or 'adiabatic_AHP'</span>
 </span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a><span class="n">MLEV</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">MLEV_init</span><span class="p">(</span><span class="n">MLEV</span><span class="p">,</span><span class="w"> </span><span class="n">FOV</span><span class="p">,</span><span class="w"> </span><span class="nb">system</span><span class="p">);</span>
 </span></code></pre></div>
-<p>MLEV settings matter only for segments labeled <code>'MLEV'</code> in <code>MRF.enc_list</code>. The prep times for each specific occurence result from the respecive entry of MLEV_.n_mlev times MLEV.t_inter times 4. In the above example, the two MLEV preparations will have total preparation times of 40 and 80 milliseconds. </p>
+<p>MLEV settings matter only for segments labeled <code>'MLEV'</code> in <code>MRF.enc_list</code>. The T2-weighted interpulse delay time is calculated as <code>MLEV.n_mlev * 4 * MLEV.t_inter</code>, and the T2rho-weighted composite pulse time as <code>MLEV.n_mlev * 4 * MLEV.tau_composite</code>, where <code>MLEV.tau_composite</code> is derived from <code>1 / MLEV.fSL</code>. In the above example, for a gradient raster time of 10 microseconds, the composite pulse times are 64 and 128 ms, and the total interpulse delay times are 0.32 and 0.64 ms (the init function enforces a minimum interpulse delay of two gradient raster steps). The full preparation also includes excitation and tip-up pulses, RF timing overhead and crusher gradients. </p>
 <h3 id="cell-12-fat-saturation-module">Cell 12: fat saturation module</h3>
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="c">%% params: Fat Saturation</span>
 </span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="n">FAT</span><span class="p">.</span><span class="n">mode</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">'on'</span><span class="p">;</span>
 </span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="n">FAT</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">FAT_init</span><span class="p">(</span><span class="n">FAT</span><span class="p">,</span><span class="w"> </span><span class="n">FOV</span><span class="p">,</span><span class="w"> </span><span class="nb">system</span><span class="p">);</span>
 </span></code></pre></div>
-<p>If fat suppression is not desired, set <code>FAT.mode = 'off';</code>. If active, each acquisition window will be preceded by a fat saturation. </p>
+<p>If fat suppression is not desired, set <code>FAT.mode = 'off';</code>. If active, each acquisition window will be preceded by a fat saturation, except in inversion segments with an inversion recovery time shorter than 200 ms. </p>
 <h3 id="cell-13-validate-encoding-and-adjust-segment-delays">Cell 13: validate encoding and adjust segment delays</h3>
 <p>Before creating events, the script checks consistency and computes required timing adjustments:</p>
 <div class="language-matlab highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c">%% check MRF encoding params and adjust segment delays</span>
@@ -2069,7 +2404,7 @@
 </span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a><span class="n">pulseq_exit</span><span class="p">();</span>
 </span></code></pre></div>
 <p><code>pulseq_exit()</code> handles timing/gradient checks and file export according to your flags in cell 1.</p>
-<p>Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling <code>seq_plot()</code> with no arguments, use <code>seq.plot('TimeRange', [0 1])</code> to plot the first second of the sequence (or adapt the time range to the part that matters to you). </p>
+<p>Here again, you should usually not need to make edits, with one exception: depending on the length of the MRF sequence, Pulseq's sequence plotting functionality can be pretty demanding and slow. You can address this by specifying the range of the sequence you want plotted. Instead of calling <code>seq.plot()</code> with no arguments, use <code>seq.plot('TimeRange', [0 1])</code> to plot the first second of the sequence (or adapt the time range to the part that matters to you). </p>
 <hr />
 <div class="admonition tip">
 <p class="admonition-title">Safe execution of Pulseq sequences</p>
@@ -2108,7 +2443,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="July 9, 2026 16:31:09 UTC">July 9, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 28, 2026 02:26:20 UTC">December 28, 2026</span>
   </span>
 
     
@@ -2270,15 +2605,15 @@
           </form>
         </aside>
       </div>
-      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout(function(){document.querySelector("[data-md-component=consent]").hidden=!1},250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map(function(e){return[e,!0]}))),location.hash="",location.reload()})</script>
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.indexes", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.indexes", "content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       

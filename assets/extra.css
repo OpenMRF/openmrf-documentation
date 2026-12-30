@@ -23,3 +23,49 @@
 /* .md-header__title { */
   /* font-size: 30px;   /*Adjust as needed */
 /* } */
+
+/* Landing page and documentation navigation buttons */
+.center-buttons.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0.65em;
+  max-width: 34em;
+  margin: 1em auto;
+}
+
+.button-grid > p {
+  display: flex;
+  min-width: 0;
+  margin: 0;
+}
+
+.button-grid .md-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35em;
+  width: 100%;
+  padding: 0.65em 0.5em;
+  text-align: center;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.button-grid .md-button .twemoji {
+  flex-shrink: 0;
+}
+
+.landing-buttons > p:last-child {
+  grid-column: 1 / -1;
+}
+
+@media screen and (max-width: 480px) {
+  .center-buttons.button-grid {
+    gap: 0.5em;
+  }
+  .button-grid .md-button {
+    font-size: 0.72rem;
+    min-height: 44px;
+  }
+}
